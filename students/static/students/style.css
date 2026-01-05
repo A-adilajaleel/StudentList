@@ -1,0 +1,144 @@
+body{
+    
+    
+    background-color: rgb(196, 196, 219);
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.heading{
+    display: flex;
+    justify-content: center;
+    color: rgb(2, 2, 49);
+}
+.land{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+border-radius: 10px;
+width:auto;
+height:auto;
+gap:10px;
+padding:55px;
+}
+
+input{
+    padding:14px;
+    border-radius: 8px;
+    border: none;
+    width: 350px;
+    background-color:whitesmoke
+    
+}
+.btn{
+     padding:14px;
+    border-radius: 8px;
+    border: none;
+    width:155px;
+    background-color: rgb(241, 241, 244);
+    color: rgb(35, 3, 3);
+    
+}
+.btn:hover{
+    cursor: pointer;
+}
+
+.link{
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+    background-color: rgb(12, 4, 42);
+    color:rgb(226, 223, 223);
+    border-radius: 10px;
+    width:200px;
+    padding:13px;
+    display: flex;
+    justify-content: center;
+    
+}
+.btnn{
+    background-color: rgb(48, 7, 86);
+    color:whitesmoke;
+     padding:14px;
+    border-radius: 8px;
+    border: none;
+    width:155px;
+}
+
+.linkk{
+     text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+    background-color:rgb(36, 3, 3);
+    color:rgb(226, 223, 223);
+    border-radius: 10px;
+    width:200px;
+    padding:13px;
+    display: flex;
+    justify-content: center;
+   margin-top: 14px;
+}
+.first{
+    background:linear-gradient(to right,rgb(3, 13, 51)),rgb(25, 13, 84);
+    box-shadow: 2px 2px 10px;
+    width:250px;
+    height:150px;
+    padding:14px;
+    color:white;
+    border-radius: 13px;
+    
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.slink{
+      text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+    background-color:rgb(79, 7, 7);
+    color:rgb(226, 223, 223);
+    border-radius: 10px;
+    width:100px;
+    padding:13px;
+    display: flex;
+    justify-content: center;
+   margin-top: 14px;
+}
+.rlink{
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+    background-color:rgb(53, 3, 35);
+    color:rgb(226, 223, 223);
+    border-radius: 10px;
+    width:100px;
+    padding:13px;
+    display: flex;
+    justify-content: center;
+   margin-top: 14px; 
+}
+.mdiv{
+    display: flex;
+
+}
+.mlink{
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   
+    background-color:rgb(14, 15, 78);
+    color:rgb(226, 223, 223);
+    border-radius: 10px;
+    width:100px;
+    padding:13px;
+    display: flex;
+    justify-content: center;
+   margin-top: 14px;
+}
